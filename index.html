@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>APEX-PAY — Figma Embed (Responsive)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="page-head">
+      <h1 class="title">APEX-PAY Prototype</h1>
+      <p class="subtitle">Interactive Figma prototype embedded responsively</p>
+    </header>
+
+    <section class="embed-container" id="embedContainer">
+      <div class="embed-toolbar" id="embedToolbar" role="toolbar" aria-label="Embed toolbar">
+        <div class="toolbar-left">
+          <button id="openBtn" class="btn" type="button" title="Open file in Figma (new tab)">Open in Figma</button>
+        </div>
+        <div class="toolbar-right">
+          <button id="fullscreenBtn" class="btn" type="button" title="Toggle fullscreen">Fullscreen</button>
+        </div>
+      </div>
+
+      <div class="embed-wrap" id="embedWrap" role="region" aria-label="APEX-PAY Figma prototype">
+        <!-- Embed (keeps the interactive prototype inside the page) -->
+        <iframe
+          id="figmaFrame"
+          class="figma-iframe"
+          src="https://embed.figma.com/design/780dFhcxMUVEiJHRb02ajK/APEX-PAY?node-id=0-1&embed-host=share"
+          title="APEX-PAY Figma prototype"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+          allow="fullscreen; autoplay; clipboard-read; clipboard-write; encrypted-media; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <div class="embed-fallback" id="embedFallback">
+        If the embed does not load, <a id="openLink" href="#" target="_blank" rel="noopener">open the prototype in Figma</a>.
+      </div>
+    </section>
+
+    <footer class="page-foot">
+      <small>Tip: Use the Fullscreen button for small screens.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
